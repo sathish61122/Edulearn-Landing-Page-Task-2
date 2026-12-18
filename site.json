@@ -1,0 +1,10 @@
+{
+  "description": "Explore popular online courses, discover learning features, and read student testimonials to find flexible education opportunities that support your goals.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
